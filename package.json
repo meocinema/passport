@@ -1,6 +1,6 @@
 {
   "name": "@meocinema/passport",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Lightweight authentication module for NestJS microservices.",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
