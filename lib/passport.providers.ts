@@ -12,7 +12,7 @@ export const createPassportAsyncOptionsProvider = (options: PassportAsyncOptions
   provide: PASSPORT_OPTIONS,
   useFactory: async (...args: any[]) => {
     const resolved = await options.useFactory(...args);
-    if (!resolved || typeof resolved !== 'string') throw new Error("[PassportModule] 'secretKey' and must be string.");
+    if (!resolved || typeof resolved.secretKey !== 'string') throw new Error("[PassportModule] 'secretKey' and must be string.");
     return Object.freeze(resolved);
   },
   inject: options.inject ?? [],
